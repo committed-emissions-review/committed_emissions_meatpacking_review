@@ -1,0 +1,622 @@
+﻿establishment_id,company,establishment_name,city,state,year,capacity_daily,corn,grass,source,type
+25,FPL Food,FPL Food,Augusta,GA,1999,1200,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2000,1500,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2001,1500,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2002,1500,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2003,1500,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2004,1500,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2005,1500,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2006,1500,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2007,1500,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2008,1500,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2009,1500,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2010,1200,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2011,1200,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2012,1250,,100,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2013,1400,2,98,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2014,1400,2,98,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2015,1250,10,90,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2016,1250,10,90,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2017,1200,10,90,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2018,1400,10,90,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2020,1500,7,93,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2021,1200,8,92,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2022,1500,7,93,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2023,1500,7,93,CBW,
+25,FPL Food,FPL Food,Augusta,GA,2024,1500,7,93,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,1999,525,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2000,550,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2001,550,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2002,550,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2003,550,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2004,550,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2005,550,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2006,550,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2007,550,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2008,570,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2009,570,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2010,600,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2011,600,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2012,650,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2013,650,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2014,650,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2015,650,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2016,650,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2017,650,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2018,650,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2019,1025,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2020,1100,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2021,1100,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2022,1100,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2023,1150,,100,CBW,
+584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",Gaffney,SC,2024,1150,,100,CBW,
+2500,Tyson,"Tyson Fresh Meats, Inc.",Hillsdale,IL,2002,3000,,,CBW,inferred
+2500,Tyson,"Tyson Fresh Meats, Inc.",Hillsdale,IL,2003,3000,,,CBW,reported
+2500,Tyson,"Tyson Fresh Meats, Inc.",Hillsdale,IL,2004,3000,100,,CBW,inferred
+2500,Tyson,"Tyson Fresh Meats, Inc.",Hillsdale,IL,2005,3000,,,CBW,inferred
+2500,Tyson,"Tyson Fresh Meats, Inc.",Hillsdale,IL,2020,3000,,,CBW,inferred
+2500,Tyson,"Tyson Fresh Meats, Inc.",Hillsdale,IL,2021,3000,,,CBW,inferred
+2500,Tyson,"Tyson Fresh Meats, Inc.",Hillsdale,IL,2022,3000,,,CBW,inferred
+2500,Tyson,"Tyson Fresh Meats, Inc.",Hillsdale,IL,2023,3000,,,CBW,inferred
+2500,Tyson,"Tyson Fresh Meats, Inc.",Hillsdale,IL,2024,3000,,,CBW,inferred
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2003,700,,100,CBW,reported
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2004,700,,,CBW,inferred
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2005,700,,,CBW,inferred
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2006,700,,,CBW,inferred
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2007,700,,,CBW,inferred
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2008,700,,,CBW,inferred
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2019,1600,,,CBW,inferred
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2020,1600,,,CBW,inferred
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2021,1600,,,CBW,inferred
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2022,1600,,,CBW,inferred
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2023,1600,,,CBW,inferred
+2957,American Foods Group,"Long Prairie Packing Company, LLC",Long Prairie,MN,2024,1600,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2003,4200,100,,CBW,reported
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2013,4800,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2014,4800,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2015,4800,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2016,4800,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2017,4800,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2018,4800,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2019,4800,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2020,4800,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2021,4800,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2022,4800,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2023,4800,,,CBW,inferred
+3245,Cargill,Cargill Meat Solutions Corp,Schuyler,NE,2024,4800,,,CBW,inferred
+3254,Tyson,"Tyson Fresh Meats, Inc.",Dakota City,NE,2002,5000,,,CBW,inferred
+3254,Tyson,"Tyson Fresh Meats, Inc.",Dakota City,NE,2003,5000,,,CBW,inferred
+3254,Tyson,"Tyson Fresh Meats, Inc.",Dakota City,NE,2004,5000,100,,CBW,reported
+3254,Tyson,"Tyson Fresh Meats, Inc.",Dakota City,NE,2005,5000,,,CBW,inferred
+3254,Tyson,"Tyson Fresh Meats, Inc.",Dakota City,NE,2020,7000,,,CBW,inferred
+3254,Tyson,"Tyson Fresh Meats, Inc.",Dakota City,NE,2021,7000,,,CBW,inferred
+3254,Tyson,"Tyson Fresh Meats, Inc.",Dakota City,NE,2022,7000,,,CBW,inferred
+3254,Tyson,"Tyson Fresh Meats, Inc.",Dakota City,NE,2023,7000,,,CBW,inferred
+3254,Tyson,"Tyson Fresh Meats, Inc.",Dakota City,NE,2024,7000,100,,CBW,
+3255,Tyson,"Tyson Fresh Meats, Inc.",Lexington,NE,2002,4800,,,CBW,inferred
+3255,Tyson,"Tyson Fresh Meats, Inc.",Lexington,NE,2003,4800,,,CBW,inferred
+3255,Tyson,"Tyson Fresh Meats, Inc.",Lexington,NE,2004,4800,100,,CBW,reported
+3255,Tyson,"Tyson Fresh Meats, Inc.",Lexington,NE,2005,4800,,,CBW,inferred
+3255,Tyson,"Tyson Fresh Meats, Inc.",Lexington,NE,2020,4800,,,CBW,inferred
+3255,Tyson,"Tyson Fresh Meats, Inc.",Lexington,NE,2021,4800,,,CBW,inferred
+3255,Tyson,"Tyson Fresh Meats, Inc.",Lexington,NE,2022,4800,,,CBW,inferred
+3255,Tyson,"Tyson Fresh Meats, Inc.",Lexington,NE,2023,4800,,,CBW,inferred
+3255,Tyson,"Tyson Fresh Meats, Inc.",Lexington,NE,2024,4800,100,,CBW,reported
+3264,JBS,Swift Beef Company,Omaha,NE,2003,1100,,100,CBW,reported
+3264,JBS,Swift Beef Company,Omaha,NE,2017,1100,,,CBW,inferred
+3264,JBS,Swift Beef Company,Omaha,NE,2018,1100,,,CBW,inferred
+3264,JBS,Swift Beef Company,Omaha,NE,2019,1100,,,CBW,inferred
+3264,JBS,Swift Beef Company,Omaha,NE,2020,1100,,,CBW,inferred
+3264,JBS,Swift Beef Company,Omaha,NE,2021,1100,,,CBW,inferred
+3264,JBS,Swift Beef Company,Omaha,NE,2022,1100,,,CBW,inferred
+3264,JBS,Swift Beef Company,Omaha,NE,2023,1100,,,CBW,inferred
+3264,JBS,Swift Beef Company,Omaha,NE,2024,1100,,100,CBW,reported
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,1999,1925,,100,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2000,2600,,100,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2001,2650,,100,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2002,2650,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2003,2650,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2004,2650,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2005,2650,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2006,2700,,100,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2007,2800,,100,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2008,2800,,100,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2009,2900,,100,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2010,2900,,100,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2011,2900,,100,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2012,2900,,100,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2013,2900,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2014,2900,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2015,2900,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2016,2900,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2017,2900,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2018,2900,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2019,2900,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2020,2900,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2021,2900,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2022,2900,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2023,2900,100,,CBW,
+3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",Omaha,NE,2024,2900,100,,CBW,
+3284,JBS,Swift Beef Company,Grand Island,NE,2003,5400,100,,CBW,reported
+3284,JBS,Swift Beef Company,Grand Island,NE,2017,6000,,,CBW,inferred
+3284,JBS,Swift Beef Company,Grand Island,NE,2018,6000,,,CBW,inferred
+3284,JBS,Swift Beef Company,Grand Island,NE,2019,6000,,,CBW,inferred
+3284,JBS,Swift Beef Company,Grand Island,NE,2020,6000,,,CBW,inferred
+3284,JBS,Swift Beef Company,Grand Island,NE,2021,6000,,,CBW,inferred
+3284,JBS,Swift Beef Company,Grand Island,NE,2022,6000,,,CBW,inferred
+3284,JBS,Swift Beef Company,Grand Island,NE,2023,6000,,,CBW,inferred
+3284,JBS,Swift Beef Company,Grand Island,NE,2024,6000,100,,CBW,reported
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2003,1800,,100,CBW,reported
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2004,1800,,100,CBW,reported
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2005,1800,,,CBW,inferred
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2006,1800,,,CBW,inferred
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2007,1800,,,CBW,inferred
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2008,1800,,,CBW,inferred
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2019,1700,,,CBW,inferred
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2020,1700,,,CBW,inferred
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2021,1700,,,CBW,inferred
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2022,1700,,,CBW,inferred
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2023,1700,,,CBW,inferred
+3360,American Foods Group,"Gibbon Packing, LLC",Gibbon,NE,2024,1700,,100,CBW,reported
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,1999,2500,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2000,2500,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2001,2500,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2002,2500,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2003,2600,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2004,2600,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2005,2600,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2006,2600,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2007,2600,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2008,2600,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2009,2600,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2010,2600,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2011,2600,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2012,2400,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2013,2400,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2014,2400,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2015,2400,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2016,2200,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2017,2400,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2018,2400,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2019,2400,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2020,2400,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2021,2400,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2022,2400,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2023,2400,100,,CBW,
+3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,Omaha,NE,2024,2400,100,,CBW,
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2001,6000,,,CBW,inferred
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2002,6000,,,CBW,inferred
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2003,6000,,,CBW,reported
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2014,6000,100,,CBW,reported
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2015,6000,100,,CBW,reported
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2016,6000,100,,CBW,reported
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2017,6000,100,,CBW,reported
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2018,6000,100,,CBW,reported
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2019,6000,100,,CBW,reported
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2020,6000,,,CBW,inferred
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2021,6000,,,CBW,inferred
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2022,6000,,,CBW,inferred
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2023,6000,,,CBW,inferred
+3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Liberal,KS,2024,6000,100,,CBW,reported
+3536,Tyson,"Tyson Fresh Meats, Inc.",Holcomb,KS,2002,6000,,,CBW,inferred
+3536,Tyson,"Tyson Fresh Meats, Inc.",Holcomb,KS,2003,6000,,,CBW,reported
+3536,Tyson,"Tyson Fresh Meats, Inc.",Holcomb,KS,2004,6000,100,,CBW,inferred
+3536,Tyson,"Tyson Fresh Meats, Inc.",Holcomb,KS,2005,6000,,,CBW,inferred
+3536,Tyson,"Tyson Fresh Meats, Inc.",Holcomb,KS,2020,6000,,,CBW,inferred
+3536,Tyson,"Tyson Fresh Meats, Inc.",Holcomb,KS,2021,6000,,,CBW,inferred
+3536,Tyson,"Tyson Fresh Meats, Inc.",Holcomb,KS,2022,6000,,,CBW,inferred
+3536,Tyson,"Tyson Fresh Meats, Inc.",Holcomb,KS,2023,6000,,,CBW,inferred
+3536,Tyson,"Tyson Fresh Meats, Inc.",Holcomb,KS,2024,6000,100,,CBW,reported
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2003,6200,100,,CBW,reported
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2013,6000,,,CBW,inferred
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2014,6000,,,CBW,inferred
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2015,6000,,,CBW,inferred
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2016,6000,,,CBW,inferred
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2017,6000,,,CBW,inferred
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2018,6000,,,CBW,inferred
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2019,6000,,,CBW,inferred
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2020,6000,,,CBW,inferred
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2021,6000,,,CBW,inferred
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2022,6000,,,CBW,inferred
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2023,6000,,,CBW,inferred
+3548,Cargill,Cargill Meat Solutions,Dodge City,KS,2024,6000,100,,CBW,reported
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2001,4000,,,CBW,inferred
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2002,4000,,,CBW,inferred
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2003,4000,,,CBW,reported
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2004,4000,,,CBW,inferred
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2014,6000,100,,CBW,reported
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2015,6000,100,,CBW,reported
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2016,6000,100,,CBW,reported
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2017,6000,100,,CBW,reported
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2018,6000,100,,CBW,reported
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2019,6000,100,,CBW,reported
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2020,6000,,,CBW,inferred
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2021,6000,,,CBW,inferred
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2022,6000,,,CBW,inferred
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2023,6000,,,CBW,inferred
+3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",Dodge City,KS,2024,6000,100,,CBW,reported
+4133,JBS,Swift Beef Company,Cactus,TX,2003,5400,100,,CBW,reported
+4133,JBS,Swift Beef Company,Cactus,TX,2017,6000,,,CBW,inferred
+4133,JBS,Swift Beef Company,Cactus,TX,2018,6000,,,CBW,inferred
+4133,JBS,Swift Beef Company,Cactus,TX,2019,6000,,,CBW,inferred
+4133,JBS,Swift Beef Company,Cactus,TX,2020,6000,,,CBW,inferred
+4133,JBS,Swift Beef Company,Cactus,TX,2021,6000,,,CBW,inferred
+4133,JBS,Swift Beef Company,Cactus,TX,2022,6000,,,CBW,inferred
+4133,JBS,Swift Beef Company,Cactus,TX,2023,6000,,,CBW,inferred
+4133,JBS,Swift Beef Company,Cactus,TX,2024,6000,100,,CBW,reported
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2003,4200,100,,CBW,reported
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2013,4500,,,CBW,inferred
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2014,4500,,,CBW,inferred
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2015,4500,,,CBW,inferred
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2016,4500,,,CBW,inferred
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2017,4500,,,CBW,inferred
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2018,4500,,,CBW,inferred
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2019,4500,,,CBW,inferred
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2020,4500,,,CBW,inferred
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2021,4500,,,CBW,inferred
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2022,4500,,,CBW,inferred
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2023,4500,,,CBW,inferred
+4138,Cargill,Cargill Meat Solutions Corporation,Friona,TX,2024,4500,100,,CBW,reported
+4143,Tyson,"Tyson Fresh Meats, Inc.",Amarillo,TX,2002,5800,,,CBW,inferred
+4143,Tyson,"Tyson Fresh Meats, Inc.",Amarillo,TX,2003,5800,,,CBW,reported
+4143,Tyson,"Tyson Fresh Meats, Inc.",Amarillo,TX,2004,5800,100,,CBW,inferred
+4143,Tyson,"Tyson Fresh Meats, Inc.",Amarillo,TX,2005,5800,,,CBW,inferred
+4143,Tyson,"Tyson Fresh Meats, Inc.",Amarillo,TX,2020,5800,,,CBW,inferred
+4143,Tyson,"Tyson Fresh Meats, Inc.",Amarillo,TX,2021,5800,,,CBW,inferred
+4143,Tyson,"Tyson Fresh Meats, Inc.",Amarillo,TX,2022,5800,,,CBW,inferred
+4143,Tyson,"Tyson Fresh Meats, Inc.",Amarillo,TX,2023,5800,,,CBW,inferred
+4143,Tyson,"Tyson Fresh Meats, Inc.",Amarillo,TX,2024,5800,100,,CBW,reported
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,1999,1400,100,,CBW,reported
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2000,1400,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2001,1400,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2002,1400,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2003,1400,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2004,1500,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2005,1500,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2006,1400,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2007,1400,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2008,1400,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2009,1600,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2010,1600,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2011,1600,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2012,1600,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2014,1400,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2015,1400,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2016,1400,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2017,1400,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2018,1200,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2019,1200,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2020,1200,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2021,1200,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2022,1200,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2023,1200,100,,CBW,
+4144,"STX Beef Company, LLC","STX Beef Company, LLC",Corpus Christi,TX,2024,1200,100,,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,1999,750,2,98,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2000,730,2,98,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2001,730,,100,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2002,730,,100,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2003,730,,100,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2004,730,,100,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2005,1200,,100,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2006,1200,,100,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2007,1200,10,90,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2008,1300,10,90,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2009,1300,,100,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2010,1500,5,95,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2011,1600,10,90,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2012,1600,10,90,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2013,1800,19,90,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2014,1800,10,90,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2015,1700,10,90,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2016,1800,10,90,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2017,1800,10,90,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2018,1800,10,90,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2019,1800,10,90,CBW,
+4151,Caviness,"Caviness Beef Packers, Ltd.",Hereford,TX,2024,2900,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,1999,750,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2000,775,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2001,775,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2002,775,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2003,800,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2004,800,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2005,800,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2006,800,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2007,800,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2008,800,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2009,1250,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2010,1250,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2011,1250,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2012,1250,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2013,1150,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2014,1150,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2015,1250,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2016,1275,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2017,1275,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2018,1350,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2019,1350,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2020,1450,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2021,1450,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2022,1450,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2023,1450,,100,CBW,
+4191,Lone Star Beef Processors,Lone Star Beef Processors,San Angelo,TX,2024,1450,,100,CBW,
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2003,4200,100,,CBW,reported
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2013,5000,,,CBW,inferred
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2014,5000,,,CBW,inferred
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2015,5000,,,CBW,inferred
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2016,5000,,,CBW,inferred
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2017,5000,,,CBW,inferred
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2018,5000,,,CBW,inferred
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2019,5000,,,CBW,inferred
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2020,5000,,,CBW,inferred
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2021,5000,,,CBW,inferred
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2022,5000,,,CBW,inferred
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2023,5000,,,CBW,inferred
+4798,Cargill,Cargill Meat Solutions,Fort Morgan,CO,2024,5000,100,,CBW,reported
+4802,JBS,JBS Tolleson Inc.,Tolleson,AZ,2003,1950,100,,CBW,reported
+4802,JBS,JBS Tolleson Inc.,Tolleson,AZ,2004,1950,100,,CBW,inferred
+4802,JBS,JBS Tolleson Inc.,Tolleson,AZ,2017,2000,,,CBW,inferred
+4802,JBS,JBS Tolleson Inc.,Tolleson,AZ,2018,2000,,,CBW,inferred
+4802,JBS,JBS Tolleson Inc.,Tolleson,AZ,2019,2000,,,CBW,inferred
+4802,JBS,JBS Tolleson Inc.,Tolleson,AZ,2020,2000,,,CBW,inferred
+4802,JBS,JBS Tolleson Inc.,Tolleson,AZ,2021,2000,,,CBW,inferred
+4802,JBS,JBS Tolleson Inc.,Tolleson,AZ,2022,2000,,,CBW,inferred
+4802,JBS,JBS Tolleson Inc.,Tolleson,AZ,2023,2000,,,CBW,inferred
+4802,JBS,JBS Tolleson Inc.,Tolleson,AZ,2024,2000,,,CBW,reported
+4820,JBS,Swift Beef Company,Hyrum,UT,2003,1600,100,,CBW,reported
+4820,JBS,Swift Beef Company,Hyrum,UT,2017,2500,,,CBW,inferred
+4820,JBS,Swift Beef Company,Hyrum,UT,2018,2500,,,CBW,inferred
+4820,JBS,Swift Beef Company,Hyrum,UT,2019,2500,,,CBW,inferred
+4820,JBS,Swift Beef Company,Hyrum,UT,2020,2500,,,CBW,inferred
+4820,JBS,Swift Beef Company,Hyrum,UT,2021,2500,,,CBW,inferred
+4820,JBS,Swift Beef Company,Hyrum,UT,2022,2500,,,CBW,inferred
+4820,JBS,Swift Beef Company,Hyrum,UT,2023,2500,,,CBW,inferred
+4820,JBS,Swift Beef Company,Hyrum,UT,2024,2500,100,,CBW,reported
+4830,JBS,Swift Beef Company,Greeley,CO,2003,5400,100,,CBW,
+4830,JBS,Swift Beef Company,Greeley,CO,2017,6000,,,CBW,inferred
+4830,JBS,Swift Beef Company,Greeley,CO,2018,6000,,,CBW,inferred
+4830,JBS,Swift Beef Company,Greeley,CO,2019,6000,,,CBW,inferred
+4830,JBS,Swift Beef Company,Greeley,CO,2020,6000,,,CBW,inferred
+4830,JBS,Swift Beef Company,Greeley,CO,2021,6000,,,CBW,inferred
+4830,JBS,Swift Beef Company,Greeley,CO,2022,6000,,,CBW,inferred
+4830,JBS,Swift Beef Company,Greeley,CO,2023,6000,,,CBW,inferred
+4830,JBS,Swift Beef Company,Greeley,CO,2024,6000,100,,CBW,
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,1999,1100,20,80,CBW,reported
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2000,1600,20,80,CBW,reported
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2001,1850,30,70,CBW,reported
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2002,2100,,,CBW,reported
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2003,2100,,,CBW,reported
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2004,2100,,,CBW,reported
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2005,1800,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2013,1700,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2014,1700,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2015,1700,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2016,1700,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2017,1700,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2018,1700,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2019,1700,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2020,1700,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2021,1700,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2022,1700,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2023,1700,,,CBW,inferred
+5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,Fresno,CA,2024,1700,,,CBW,reported
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,1999,900,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2000,1000,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2001,1000,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2002,1000,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2003,800,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2004,800,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2005,850,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2006,850,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2007,850,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2008,850,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2009,840,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2010,900,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2011,925,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2012,910,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2013,910,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2014,1100,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2015,1100,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2016,1100,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2017,1200,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2018,1200,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2019,1200,100,,CBW,
+5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,Selma,CA,2024,1500,100,,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,1999,650,,100,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2000,700,,100,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2001,700,,100,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2002,700,,100,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2003,700,,100,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2004,750,,100,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2005,750,5,95,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2006,750,5,95,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2007,800,5,95,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2008,800,5,95,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2009,800,10,90,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2010,900,10,90,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2011,900,10,90,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2012,1300,15,85,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2013,1350,15,85,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2014,1300,15,85,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2015,1300,15,85,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2016,1300,15,85,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2017,1300,15,85,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2018,1300,15,85,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2019,1550,15,85,CBW,
+5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",Hanford,CA,2024,1300,,100,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,1999,1100,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2000,1100,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2001,1100,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2002,1100,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2003,1100,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2004,1100,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2005,1250,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2006,1600,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2007,1600,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2008,1600,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2009,1600,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2010,1600,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2011,1600,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2012,1600,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2013,1500,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2014,1500,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2015,1500,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2016,1500,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2017,1550,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2018,1550,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2019,1550,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2020,1650,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2021,1650,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2022,1650,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2023,1650,100,,CBW,
+5917,Agri Beef Co.,"Washington Beef, LLC",Toppenish,WA,2024,1650,100,,CBW,
+6129,Tyson,"Tyson Fresh Meats, Inc.",Wallula,WA,2002,2200,,,CBW,inferred
+6129,Tyson,"Tyson Fresh Meats, Inc.",Wallula,WA,2003,2200,,,CBW,reported
+6129,Tyson,"Tyson Fresh Meats, Inc.",Wallula,WA,2004,2200,100,,CBW,inferred
+6129,Tyson,"Tyson Fresh Meats, Inc.",Wallula,WA,2005,2200,,,CBW,inferred
+6129,Tyson,"Tyson Fresh Meats, Inc.",Wallula,WA,2020,2200,,,CBW,inferred
+6129,Tyson,"Tyson Fresh Meats, Inc.",Wallula,WA,2021,2200,,,CBW,inferred
+6129,Tyson,"Tyson Fresh Meats, Inc.",Wallula,WA,2022,2200,,,CBW,inferred
+6129,Tyson,"Tyson Fresh Meats, Inc.",Wallula,WA,2023,2200,,,CBW,inferred
+6129,Tyson,"Tyson Fresh Meats, Inc.",Wallula,WA,2024,2200,100,,CBW,reported
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,1999,1900,80,20,CBW,reported
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,2000,2375,85,15,CBW,reported
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,2003,2375,,,CBW,reported
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,2004,2375,,,CBW,inferred
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,2017,2000,,,CBW,inferred
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,2018,2000,,,CBW,inferred
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,2019,2000,,,CBW,inferred
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,2020,2000,,,CBW,inferred
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,2021,2000,,,CBW,inferred
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,2022,2000,,,CBW,inferred
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,2023,2000,,,CBW,inferred
+6422,JBS,"JBS Souderton, Inc.",Souderton,PA,2024,2000,,,CBW,reported
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2003,200,,100,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2010,300,100,,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2011,300,100,,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2012,300,100,,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2013,250,100,,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2014,350,,100,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2015,375,,100,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2016,450,,100,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2017,550,,100,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2018,1200,,100,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2019,1200,,100,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2020,1200,,100,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2021,1200,,100,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2022,1200,,100,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2023,1200,,100,CBW,
+6478,Nicholas Meat LLC,Nicholas Meat LLC,Loganton,PA,2024,1200,,100,CBW,
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,1999,1900,23,77,CBW,reported
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2000,1900,23,77,CBW,reported
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2001,1900,29,71,CBW,reported
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2003,1900,,,CBW,reported
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2013,1900,,,CBW,inferred
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2014,1900,,,CBW,inferred
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2015,1900,,,CBW,inferred
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2016,1900,,,CBW,inferred
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2017,1900,,,CBW,inferred
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2018,1900,,,CBW,inferred
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2019,1900,,,CBW,inferred
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2020,1900,,,CBW,inferred
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2021,1900,,,CBW,inferred
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2022,1900,,,CBW,inferred
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2023,1900,,,CBW,inferred
+6667,Cargill,Cargill Meat Solutions Corporation,Wyalusing,PA,2024,1900,,,CBW,reported
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,1999,1875,60,40,CBW,reported
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2000,1875,60,40,CBW,reported
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2001,1900,60,40,CBW,reported
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2002,1900,,,CBW,reported
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2003,1900,,,CBW,reported
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2004,2000,,,CBW,inferred
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2005,2000,,,CBW,inferred
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2006,2000,,,CBW,inferred
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2007,2000,,,CBW,inferred
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2008,2000,,,CBW,inferred
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2019,2500,,,CBW,inferred
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2020,2500,,,CBW,inferred
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2021,2500,,,CBW,inferred
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2022,2500,,,CBW,inferred
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2023,2500,,,CBW,inferred
+6953,American Foods Group,"Green Bay Dressed Beef, LLC",Green Bay,WI,2024,2500,,,CBW,reported
+6958,JBS,"JBS Green Bay, Inc.",Green Bay,WI,2003,2000,,,CBW,reported
+6958,JBS,"JBS Green Bay, Inc.",Green Bay,WI,2004,2400,,,CBW,inferred
+6958,JBS,"JBS Green Bay, Inc.",Green Bay,WI,2017,2000,,,CBW,inferred
+6958,JBS,"JBS Green Bay, Inc.",Green Bay,WI,2018,2000,,,CBW,inferred
+6958,JBS,"JBS Green Bay, Inc.",Green Bay,WI,2019,2000,,,CBW,inferred
+6958,JBS,"JBS Green Bay, Inc.",Green Bay,WI,2020,2000,,,CBW,inferred
+6958,JBS,"JBS Green Bay, Inc.",Green Bay,WI,2021,2000,,,CBW,inferred
+6958,JBS,"JBS Green Bay, Inc.",Green Bay,WI,2022,2000,,,CBW,inferred
+6958,JBS,"JBS Green Bay, Inc.",Green Bay,WI,2023,2000,,,CBW,inferred
+6958,JBS,"JBS Green Bay, Inc.",Green Bay,WI,2024,2000,,,CBW,reported
+6959,JBS,"JBS Plainwell, Inc.",Plainwell,MI,2003,1600,,,CBW,reported
+6959,JBS,"JBS Plainwell, Inc.",Plainwell,MI,2004,1600,,,CBW,reported
+6959,JBS,"JBS Plainwell, Inc.",Plainwell,MI,2017,1700,,,CBW,inferred
+6959,JBS,"JBS Plainwell, Inc.",Plainwell,MI,2018,1700,,,CBW,inferred
+6959,JBS,"JBS Plainwell, Inc.",Plainwell,MI,2019,1700,,,CBW,inferred
+6959,JBS,"JBS Plainwell, Inc.",Plainwell,MI,2020,1700,,,CBW,inferred
+6959,JBS,"JBS Plainwell, Inc.",Plainwell,MI,2021,1700,,,CBW,inferred
+6959,JBS,"JBS Plainwell, Inc.",Plainwell,MI,2022,1700,,,CBW,inferred
+6959,JBS,"JBS Plainwell, Inc.",Plainwell,MI,2023,1700,,,CBW,inferred
+6959,JBS,"JBS Plainwell, Inc.",Plainwell,MI,2024,1700,,,CBW,reported
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2003,1100,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2004,1100,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2005,1100,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2006,1200,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2007,1200,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2008,1200,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2009,1200,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2010,1300,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2011,1300,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2012,1300,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2013,1350,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2014,1350,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2015,1350,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2016,1300,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2017,1250,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2018,1250,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2019,1250,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2020,2100,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2021,2100,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2022,2100,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2023,2200,100,,CBW,
+8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,Arkansas City,KS,2024,2100,100,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2001,1600,100,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2002,1600,100,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2003,1600,100,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2004,1600,100,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2005,1600,100,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2006,1800,,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2016,1200,,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2017,1200,,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2018,1200,,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2019,1600,,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2020,1600,,,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2021,1600,90,10,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2022,1600,90,10,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2023,1600,95,5,CBW,
+8349,One World Beef Packers,One World Beef Packers,Brawley,CA,2024,1600,100,,CBW,
+126444,National Beef Packing Co. LLC,"Iowa Premium, LLC",Tama,IA,2003,1200,100,,CBW,
+126444,National Beef Packing Co. LLC,"Iowa Premium, LLC",Tama,IA,2004,1200,100,,CBW,
+126444,National Beef Packing Co. LLC,"Iowa Premium, LLC",Tama,IA,2014,1100,100,,CBW,
+126444,National Beef Packing Co. LLC,"Iowa Premium, LLC",Tama,IA,2015,1100,100,,CBW,
+126444,National Beef Packing Co. LLC,"Iowa Premium, LLC",Tama,IA,2016,1200,100,,CBW,
+126444,National Beef Packing Co. LLC,"Iowa Premium, LLC",Tama,IA,2017,1100,100,,CBW,
+126444,National Beef Packing Co. LLC,"Iowa Premium, LLC",Tama,IA,2018,1100,100,,CBW,
+126444,National Beef Packing Co. LLC,"Iowa Premium, LLC",Tama,IA,2019,1200,100,,CBW,
+126444,National Beef Packing Co. LLC,"Iowa Premium, LLC",Tama,IA,2024,1200,100,,CBW,
+126998,DemKota Ranch Beef,"New Angus, LLC",Aberdeen,SD,2015,1500,100,,CBW,
+126998,DemKota Ranch Beef,"New Angus, LLC",Aberdeen,SD,2016,1500,100,,CBW,
+126998,DemKota Ranch Beef,"New Angus, LLC",Aberdeen,SD,2017,1500,100,,CBW,
+126998,DemKota Ranch Beef,"New Angus, LLC",Aberdeen,SD,2018,1200,100,,CBW,
+126998,DemKota Ranch Beef,"New Angus, LLC",Aberdeen,SD,2019,1200,100,,CBW,
+126998,DemKota Ranch Beef,"New Angus, LLC",Aberdeen,SD,2020,1300,100,,CBW,
+126998,DemKota Ranch Beef,"New Angus, LLC",Aberdeen,SD,2021,1300,100,,CBW,
+126998,DemKota Ranch Beef,"New Angus, LLC",Aberdeen,SD,2022,1300,100,,CBW,
+126998,DemKota Ranch Beef,"New Angus, LLC",Aberdeen,SD,2023,1300,100,,CBW,
+126998,DemKota Ranch Beef,"New Angus, LLC",Aberdeen,SD,2024,1300,100,,CBW,
+6163082,Caviness,"CS Beef Packers, LLC",Kuna,ID,2017,1700,,,CBW,
+6163082,Caviness,"CS Beef Packers, LLC",Kuna,ID,2018,1800,10,90,CBW,
+6163082,Caviness,"CS Beef Packers, LLC",Kuna,ID,2019,1800,10,90,CBW,
+6163082,Caviness,"CS Beef Packers, LLC",Kuna,ID,2024,1700,,,CBW,
+6165607,Agri Beef Co.,True West Beef LLC,Jerome,ID,2024,500,,,CBW,
+6167739,American Foods Group,"America's Heartland Packing, LLC",Wright City,MO,2025,2400,,,CBW,

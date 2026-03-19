@@ -1,0 +1,24 @@
+﻿establishment_id,state,company,year,confidence,type,event,source
+2957,minnesota,American Foods Group,2008,high,upgrade,Reported capacity expansion,https://www.wadenapj.com/sports/long-prairie-packing-company-announces-big-expansion
+3245,nebraska,Cargill,2012,medium,upgrade,Electricity updgrade,https://www.provisioneronline.com/articles/97620-cargill-nebraska-plant-completes-4-million-in-energy-upgrades
+3254,nebraska,Tyson,2012,high,upgrade,Reported capacity expansion,https://www.meatpoultry.com/articles/6859-dakota-city-plant-upgrades-may-spur-consolidation
+3254,nebraska,Tyson,2017,high,upgrade,Reported capacity expansion,https://www.meatpoultry.com/articles/19247-tyson-s-beef-battleship
+3284,nebraska,JBS,2007,low,acquisition,JBS purchased Swift,
+3548,kansas,Cargill,2013,medium,upgrade,Distribution upgrade,https://www.provisioneronline.com/articles/99485-cargill-announces-significant-investments-in-thailand-kansas-processing-plants
+3551,kansas,National Beef Packing Co. LLC,2010,high,report,Public report,https://www.sec.gov/Archives/edgar/data/1273784/000110465910054679/a10-20101_110k.htm
+4133,texas,JBS,2007,low,acquisition,JBS purchased Swift,
+4138,texas,Cargill,2013,medium,upgrade,Plainview plant closure and cattle diversion,https://www.reuters.com/article/business/energy/cargill-to-shut-texas-beef-plant-as-cattle-herd-shrinks-idUSL1E9CHASC
+4144,texas,"STX Beef Company, LLC",2013,medium,upgrade,Acquisition and capacity expansion,https://www.provisioneronline.com/articles/99116-sam-kane-beef-processors-announces-acquisition-by-texas-ranchers-cattlemen
+4151,texas,Caviness,2020,high,upgrade,Reported capacity expansion,https://www.drovers.com/markets/caviness-plans-expand-packing-plant-capacity-2-600-head-day
+4798,colorado,Cargill,2013,medium,upgrade,Plainview plant closure and cattle diversion,https://www.reuters.com/article/business/energy/cargill-to-shut-texas-beef-plant-as-cattle-herd-shrinks-idUSL1E9CHASC
+4820,utah,JBS,2015,high,upgrade,Reported capacity expansion,https://www.bakeryandsnacks.com/Article/2015/02/02/JBS-75-million-expansion-beef-processing-plant-Utah/
+4830,colorado,JBS,2007,low,acquisition,JBS purchased Swift,
+5144,california,"Central Valley Meat Co., Inc.",2020,low,upgrade,CVMHC purchased Harris,https://www.just-food.com/news/central-valley-buys-beef-plant-from-cargill/?cf-view
+5289,california,"Central Valley Meat Co., Inc.",2021,high,upgrade,Reported capacity expansion,https://centralcalifornia.org/hanford-cas-central-valley-meat-betting-big-on-beef-with-expansion/
+5917,washington,Agri Beef Co.,2006,high,upgrade,Reported capacity expansion,https://www.meatpoultry.com/articles/1864-the-sum-of-the-parts
+6422,pennsylvania,JBS,2013,low,acquisition,WH Group purchased from Smithfield,
+6958,wisconsin,JBS,2007,low,acquisition,JBS purchased from Smithfield,
+8349,california,One World Beef Packers,2006,low,upgrade,National Beef purchased Brawley Beef,https://progressivegrocer.com/national-beef-set-acquire-brawley-beef
+8349,california,One World Beef Packers,2014,high,closure,National Beef closed Brawley plant,https://www.reuters.com/article/business/media-telecom/national-beef-to-shut-california-plant-cites-tight-cattle-supply-idUSL2N0L51GW/
+8349,california,One World Beef Packers,2016,high,upgrade,One World Beef purchased/upgraded plant,https://www.beefmagazine.com/farm-business-management/california-beef-packing-plant-sees-new-life
+126998,south dakota,DemKota Ranch Beef,2012,high,opening,Opening,https://www.capjournal.com/news/aberdeen-beef-plant-open-again-and-slaughtering-cattle/article_b0a76552-8f0b-11e5-aab0-4747ca2759bc.html

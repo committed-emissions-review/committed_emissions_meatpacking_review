@@ -1,0 +1,45 @@
+,establishment_id,company,name,state,capacity_daily,annual_capacity,emissions_Mt_unmitigated,pct_of_total_emissions_unmitigated,emissions_Mt_mitigated,pct_of_total_emissions_mitigated
+0,25,FPL Food,FPL Food,georgia,1500,390000,2.00275413,1.1862,1.6941167099999999,1.1862
+1,584,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",south_carolina,1150,299000,1.5354448330000001,0.9095,1.298822811,0.9095
+2,2500,Tyson,"Tyson Fresh Meats, Inc.",illinois,3000,780000,4.00550826,2.3725,3.3882334199999997,2.3725
+3,2957,American Foods Group,"Long Prairie Packing Company, LLC",minnesota,1600,416000,2.136271072,1.2653,1.8070578239999997,1.2653
+4,3245,Cargill,Cargill Meat Solutions Corp,nebraska,4800,1248000,6.408813216,3.796,5.421173472,3.796
+5,3254,Tyson,"Tyson Fresh Meats, Inc.",nebraska,7000,1820000,9.34618594,5.5358,7.90587798,5.5358
+6,3264,JBS,Swift Beef Company,nebraska,1100,286000,1.468686362,0.8699,1.2423522540000003,0.8699
+7,3282,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",nebraska,2900,754000,3.871991318,2.2934,3.275292306,2.2934
+8,3284,JBS,Swift Beef Company,nebraska,6000,1560000,8.01101652,4.745,6.776466839999999,4.745
+9,3360,American Foods Group,"Gibbon Packing, LLC",nebraska,1700,442000,2.269788014,1.3444,1.9199989379999998,1.3444
+10,3493,Nebraska Beef Ltd.,Nebraska Beef Ltd.,nebraska,2400,624000,3.204406608,1.898,2.710586736,1.898
+11,3534,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",kansas,6000,1560000,8.01101652,4.745,6.776466839999999,4.745
+12,3536,Tyson,"Tyson Fresh Meats, Inc.",kansas,6000,1560000,8.01101652,4.745,6.776466839999999,4.745
+13,3548,Cargill,Cargill Meat Solutions,kansas,6000,1560000,8.01101652,4.745,6.776466839999999,4.745
+14,3551,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",kansas,6000,1560000,8.01101652,4.745,6.776466839999999,4.745
+15,4133,JBS,Swift Beef Company,texas,6000,1560000,8.01101652,4.745,6.776466839999999,4.745
+16,4138,Cargill,Cargill Meat Solutions Corporation,texas,4500,1170000,6.00826239,3.5587,5.08235013,3.5587
+17,4143,Tyson,"Tyson Fresh Meats, Inc.",texas,5800,1508000,7.743982636,4.5868,6.550584612,4.5868
+18,4144,"STX Beef Company, LLC","STX Beef Company, LLC",texas,1200,312000,1.602203304,0.949,1.355293368,0.949
+19,4151,Caviness,"Caviness Beef Packers, Ltd.",texas,2900,754000,3.871991318,2.2934,3.275292306,2.2934
+20,4191,Lone Star Beef Processors,Lone Star Beef Processors,texas,1450,377000,1.935995659,1.1467,1.637646153,1.1467
+21,4798,Cargill,Cargill Meat Solutions,colorado,5000,1300000,6.6758470999999995,3.9541,5.647055699999999,3.9541
+22,4802,JBS,JBS Tolleson Inc.,arizona,2000,520000,2.67033884,1.5817,2.25882228,1.5817
+23,4820,JBS,Swift Beef Company,utah,2500,650000,3.3379235499999997,1.9771,2.8235278499999996,1.9771
+24,4830,JBS,Swift Beef Company,colorado,6000,1560000,8.01101652,4.745,6.776466839999999,4.745
+25,5117,"Central Valley Meat Co., Inc.",Western Valley Meat Company,california,1700,442000,2.269788014,1.3444,1.9199989379999998,1.3444
+26,5144,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,california,1500,390000,2.00275413,1.1862,1.6941167099999999,1.1862
+27,5289,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",california,1300,338000,1.7357202459999999,1.0281,1.468234482,1.0281
+28,5917,Agri Beef Co.,"Washington Beef, LLC",washington,1650,429000,2.2030295429999995,1.3049,1.863528381,1.3049
+29,6129,Tyson,"Tyson Fresh Meats, Inc.",washington,2200,572000,2.937372724,1.7398,2.4847045080000005,1.7398
+30,6422,JBS,"JBS Souderton, Inc.",pennsylvania,2000,520000,2.67033884,1.5817,2.25882228,1.5817
+31,6478,Nicholas Meat LLC,Nicholas Meat LLC,pennsylvania,1200,312000,1.602203304,0.949,1.355293368,0.949
+32,6667,Cargill,Cargill Meat Solutions Corporation,pennsylvania,1900,494000,2.536821898,1.5026,2.145881166,1.5026
+33,6953,American Foods Group,"Green Bay Dressed Beef, LLC",wisconsin,2500,650000,3.3379235499999997,1.9771,2.8235278499999996,1.9771
+34,6958,JBS,"JBS Green Bay, Inc.",wisconsin,2000,520000,2.67033884,1.5817,2.25882228,1.5817
+35,6959,JBS,"JBS Plainwell, Inc.",michigan,1700,442000,2.269788014,1.3444,1.9199989379999998,1.3444
+36,8165,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,kansas,2100,546000,2.803855782,1.6607,2.371763394,1.6607
+37,8349,One World Beef Packers,One World Beef Packers,california,1600,416000,2.136271072,1.2653,1.8070578239999997,1.2653
+38,126444,National Beef Packing Co. LLC,"Iowa Premium, LLC",iowa,1200,312000,1.602203304,0.949,1.355293368,0.949
+39,126998,DemKota Ranch Beef,"New Angus, LLC",south_dakota,1300,338000,1.7357202459999999,1.0281,1.468234482,1.0281
+40,6163082,Caviness,"CS Beef Packers, LLC",idaho,1700,442000,2.269788014,1.3444,1.9199989379999998,1.3444
+41,6165607,Agri Beef Co.,True West Beef LLC,idaho,500,130000,0.66758471,0.3954,0.56470557,0.3954
+42,6167739,American Foods Group,American Foods Group,missouri,2400,624000,3.204406608,1.898,2.710586736,1.898
+43,6168099,Sustainable Beef,Sustainable Beef,nebraska,1500,390000,2.00275413,1.1862,1.6941167099999999,1.1862

@@ -1,0 +1,30 @@
+investment_idx,establishment_id,state,company,name,start_year,end_year,capacity
+0,25,georgia,FPL Food,FPL Food,2023,2033,1500
+1,584,south_carolina,"Brown Packing Co., Inc.","Brown Packing Co., Inc.",2024,2038,1150
+2,2500,illinois,Tyson,"Tyson Fresh Meats, Inc.",2021,2038,3000
+3,2957,minnesota,American Foods Group,"Long Prairie Packing Company, LLC",2021,2036,1600
+4,3254,nebraska,Tyson,"Tyson Fresh Meats, Inc.",2021,2034,7000
+5,3282,nebraska,"Greater Omaha Packing Co., Inc.","Greater Omaha Packing Co., Inc.",2019,2034,2900
+6,3284,nebraska,JBS,Swift Beef Company,2018,2036,6000
+7,3534,kansas,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",2024,2042,6000
+8,3548,kansas,Cargill,Cargill Meat Solutions,2015,2031,6000
+9,3551,kansas,National Beef Packing Co. LLC,"National Beef Packing Co., L.L.C.",2019,2034,6000
+10,4133,texas,JBS,Swift Beef Company,2012,2030,6000
+11,4138,texas,Cargill,Cargill Meat Solutions Corporation,2022,2040,4500
+12,4143,texas,Tyson,"Tyson Fresh Meats, Inc.",2024,2041,5800
+13,4151,texas,Caviness,"Caviness Beef Packers, Ltd.",2021,2037,2900
+14,4802,arizona,JBS,JBS Tolleson Inc.,2015,2032,1975
+15,4820,utah,JBS,Swift Beef Company,2016,2037,2500
+16,5144,california,"Central Valley Meat Co., Inc.",Harris Ranch Beef Company,2021,2033,1500
+17,5289,california,"Central Valley Meat Co., Inc.","Central Valley Meat Co., Inc.",2012,2026,1300
+18,6478,pennsylvania,Nicholas Meat LLC,Nicholas Meat LLC,2023,2039,1200
+19,6953,wisconsin,American Foods Group,"Green Bay Dressed Beef, LLC",2023,2040,2500
+20,6959,michigan,JBS,"JBS Plainwell, Inc.",2012,2028,1650
+21,8165,kansas,Creekstone Farms Premium Beef LLC,Creekstone Farms Premium Beef LLC,2021,2042,2100
+22,8349,california,One World Beef Packers,One World Beef Packers,2020,2033,1600
+23,126444,iowa,National Beef Packing Co. LLC,"Iowa Premium, LLC",2013,2027,1150
+24,126998,south_dakota,DemKota Ranch Beef,"New Angus, LLC",2012,2037,1500
+25,6163082,idaho,Caviness,"CS Beef Packers, LLC",2017,2042,1700
+26,6165607,idaho,Agri Beef Co.,True West Beef LLC,2024,2049,500
+27,6167739,missouri,American Foods Group,American Foods Group,2025,2050,2400
+28,6168099,nebraska,Sustainable Beef,Sustainable Beef,2025,2050,1500
