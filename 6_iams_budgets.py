@@ -14,7 +14,7 @@ Pre-processing:
 
 Inputs:
 -------
-data/processed/4_AR6_USA.csv
+data/raw_inputs/IPCC_AR6/AR6_USA_only.csv.zip <- unpack .zip prior to use
 
 Outputs:
 --------
@@ -41,7 +41,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parent
-INPUT_CSV = ROOT / "data" / "processed" / "4_AR6_USA.csv"
+INPUT_CSV = ROOT / "data" / "raw_inputs" / "IPCC_AR6" / "AR6_USA_only.csv"
 
 OUTPUT_PLOT = ROOT / "plots" / "iams_glidepaths.jpg"
 OUTPUT_CSV = ROOT / "data" / "output" / "6_iams_budgets.csv"

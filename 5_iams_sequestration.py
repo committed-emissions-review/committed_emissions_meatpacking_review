@@ -1,5 +1,5 @@
 """
-4_iams_sequestration.py
+5_iams_sequestration.py
 
 Purpose:
 --------
@@ -14,7 +14,7 @@ Pre-processing:
 
 Inputs:
 -------
-data/processed/4_AR6_USA.csv
+data/raw_inputs/IPCC_AR6/AR6_USA_only.csv.zip <- unpack .zip prior to use
 
 Outputs:
 --------
@@ -47,7 +47,7 @@ from matplotlib.ticker import FuncFormatter
 print("Loading parameters...")
 
 ROOT = Path(__file__).resolve().parent
-RAW_DIR = ROOT / "data" / "processed"
+RAW_DIR = ROOT / "data" / "raw_inputs" / "IPCC_AR6" 
 
 CSV_DIR = ROOT / "data" / "output"
 PLOTS_DIR = ROOT / "plots"

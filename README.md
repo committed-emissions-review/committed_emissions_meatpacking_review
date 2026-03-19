@@ -19,10 +19,9 @@ Scripts should be run in the following order:
 
 `sample_change_detection.py` contains process for PELT change detection on satellite imagery on a sample plant. Operating this script requires a Google Earth Engine account and authentication and to upload an input file as an asset
 `emissions_factors.py` contains emissions parameters used throughout the analysis.
+`cattle_emissions.xlsx` was constructed separately and is available in the Excel file
 
-## Notes
-- `cattle_emissions.xlsx` was constructed separately in Excel and is included for reference at https://doi.org/10.5281/zenodo.18468574
-- Due to file size, filtered IIASA Scenario Explorer scenarios (`4_AR6_USA.csv`) can be downloaded at https://doi.org/10.5281/zenodo.18468574)
+## Note
 - Generative AI tools were used for code assistance; all logic, assumptions, and outputs were manually reviewed and incrementally validated by the author.
 
 ## Environment

@@ -258,9 +258,6 @@ timeline.loc[mask, "MtCo2e_investments_maintained_mitigated"] = glide_values
 # ======================================================
 # Imports and parameters
 # ======================================================
-import pandas as pd
-import numpy as np
-from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 
